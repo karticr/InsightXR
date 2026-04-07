@@ -1,14 +1,112 @@
-Library/
-Temp/
-Obj/
-Build/
-Builds/
-Logs/
+# =========================
+# Unity Generated Folders
+# =========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
 UserSettings/
+
+# =========================
+# Memory Captures
+# =========================
+[Mm]emoryCaptures/
+
+# =========================
+# Asset Import Pipeline
+# =========================
+Assets/AssetStoreTools*
+
+# =========================
+# Visual Studio / VS Code
+# =========================
 .vs/
+.vscode/
 *.csproj
 *.unityproj
 *.sln
 *.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# =========================
+# Unity Cache Server
+# =========================
+/[Ll]ibrary/Cache/
+
+# =========================
+# Builds
+# =========================
 *.apk
 *.aab
+*.unitypackage
+*.app
+*.exe
+*.ipa
+*.xcodeproj
+*.xcworkspace
+
+# =========================
+# Android / IL2CPP
+# =========================
+*.aar
+*.so
+libil2cpp*
+*.symbols.zip
+
+# =========================
+# Crashlytics / Firebase
+# =========================
+crashlytics-build.properties
+
+# =========================
+# Temporary Files
+# =========================
+*.tmp
+*.temp
+*.log
+
+# =========================
+# OS Generated Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Archives
+# =========================
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# =========================
+# Large Media Files (optional)
+# =========================
+*.mp4
+*.mov
+*.avi
+*.psd
+*.fbx
+*.obj
+*.blend
+
+# =========================
+# Addressables
+# =========================
+ServerData/
+
+# =========================
+# JetBrains Rider
+# =========================
+.idea/
+*.sln.iml
